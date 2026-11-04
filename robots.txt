@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin.html
 Disallow: /admin-chats.html
 
-Sitemap: https://kreationdigitals.com/sitemap.xml
+Sitemap: https://kreationdigitals.ng/sitemap.xml
